@@ -1,3 +1,3 @@
 # LibreMercado_PHP
 
-PROXIMAMENTE
+PROXIMAMENTE ...
